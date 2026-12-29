@@ -1,6 +1,6 @@
 # Rishik Raj P’s portfolio
 
-Five chapters built with static HTML, TypeScript, CSS and one WebGL canvas. The production build uses the root path for [rishik-0.github.io](https://rishik-0.github.io/). The `docs/` directory contains the archived Pages edition.
+Five chapters built with static HTML, TypeScript, CSS and one WebGL canvas. The production build is served at [rishik-0.github.io/Portfolio/](https://rishik-0.github.io/Portfolio/). The `docs/` directory contains the archived Pages edition.
 
 ## Local review
 
@@ -14,7 +14,7 @@ npm test
 npm run preview -- --host 127.0.0.1
 ```
 
-Open [the local portfolio](http://127.0.0.1:4173/). Use `npm run dev` for development. The Vite build emits `dist/` and the page generator writes its intermediates to `.site/`.
+Open [the local portfolio](http://127.0.0.1:4173/Portfolio/). Use `npm run dev` for development. The Vite build emits `dist/` and the page generator writes its intermediates to `.site/`.
 
 Run `CHROME_PATH=/path/to/chrome npm run test:browser` with the preview running. On this checkout, the default Chrome path is `/opt/google/chrome/google-chrome`. Captures and browser results go to `review-captures/repair/`. Set `PORTFOLIO_TEST_GROUP` to `interaction`, `fallback`, `desktop-wide`, `desktop-short`, `desktop-standard` or `mobile` to run a smaller group. The production build also supports `?review=1` for local frame intervals in `window.portfolioReview`.
 
