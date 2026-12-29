@@ -159,5 +159,5 @@ ${p.links||p.demo?`<section><h2>Source and demo</h2><ul>${[...(p.links??[]),...(
 }
 for (const [file, target] of [['about', 'about'], ['projects', 'work'], ['contact', 'contact']]) {
   const url = base + '#' + target;
-  await page(file + '.html', `<!doctype html><html lang="en"><meta charset="utf-8"><title>${profile.name}</title><link rel="icon" href="${art('geist-r.svg')}" type="image/svg+xml"><meta http-equiv="refresh" content="0;url=${url}"><link rel="canonical" href="${url}"><p><a href="${url}">Continue to ${target}</a></p></html>`);
+  await page(file + '.html', `<!doctype html><html lang="en"><meta charset="utf-8"><title>${profile.name}</title><link rel="icon" href="${art('geist-r.svg')}" type="image/svg+xml"><meta http-equiv="refresh" content="0;url=${url}"><link rel="canonical" href="https://rishik-0.github.io${url}"><p><a href="${url}">Continue to ${target}</a></p></html>`);
 }

@@ -1,1 +1,1 @@
-export const siteBase = '/Portfolio-Cinema/';
+export const siteBase = '/';
